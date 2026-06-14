@@ -58,7 +58,7 @@ export default function Reverse() {
       {result && (
         <div style={{ marginTop: 32 }}>
           <h2 style={{ marginBottom: 16 }}>Similar to {result.query}</h2>
-          {result.matches.map((match, i) => (
+          {(result.matches || []).map((match, i) => (
             <div key={i} className={`card-hover fade-up fade-up-delay-${i + 1}`} style={S.card}>
               <div style={S.cardRow}>
                 <span style={S.name}>{match.name}</span>
